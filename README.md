@@ -44,10 +44,10 @@ I'm open to collaborating on:
   <a href="https://www.linkedin.com/in/aryabh-raj-595b21298" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM" target="blank">
+  <a href="https://www.instagram.com/aryabh_rajsingh?cnvx=djc1MTJ6NDg1Z2tu" target="blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:aryabhraj@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
