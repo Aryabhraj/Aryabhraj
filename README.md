@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=200&section=header&text=Welcome%20to%20My%20Digital%20Space!&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Passionate%20about%20Full-Stack%20Development%20%26%20Data%20Analytics&descAlignY=60&descSize=16" width="100%"/>
+  <img src="https://github.com/Aryabhraj.png" width="180" style="border-radius: 50%;" alt="Aryabh Raj Profile Photo" />
 </p>
 
 ## 🚀 About Me
